@@ -489,7 +489,7 @@ export default function DashboardPage() {
                       <td className="px-4 py-3 font-mono text-xs text-white">
                         <div className="font-semibold text-neutral-200">{cleanName}</div>
                         <div className="text-[10px] text-neutral-500 truncate max-w-xs">
-                          {test.test_id.split('::').pop()}
+                          {test.test_id?.split('::').pop() ?? ''}
                         </div>
                       </td>
                       <td className="px-4 py-3 text-xs text-neutral-300">
